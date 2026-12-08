@@ -1,23 +1,30 @@
 
-# 👨‍💻 Kashyap Dudi
+<!-- ANIMATED HEADER -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:6A5ACD&height=220&section=header&text=Kashyap%20Dudi&fontSize=50&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Aspiring%20Software%20Developer&descAlignY=58&descSize=18" width="100%" />
+</p>
 
-### 🚀 Aspiring Software Developer | Java | Python | Web Development
+<h3 align="center">
+  🚀 Computer Science Engineering Student | Aspiring Software Developer
+</h3>
 
-Hello! I'm **Kashyap Dudi**, a third-year Computer Science Engineering student from Hyderabad, India. I'm passionate about software development, web technologies, and building practical solutions through programming.
-
-I'm continuously learning new technologies, improving my coding skills, and working on projects to grow as a developer.
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Java+%7C+Python+%7C+HTML;Always+Learning+New+Technologies;Building+Projects+Step+by+Step" />
+</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 B.Tech Computer Science Engineering Student (2028)
-- 💻 Interested in Software Development and Web Development
-- 🌱 Currently improving my programming skills
-- 🏠 Worked on a Voice Controlled Home Automation System
-- 📚 Worked on an Online Library Management System
-- 🤝 Interested in Team Leadership and Collaboration
-- 🎯 Always ready to learn and explore new technologies
+Hello! I'm **Kashyap Dudi**, a third-year Computer Science Engineering student from Hyderabad, India.
+
+- 🎓 Pursuing B.Tech in Computer Science Engineering (2028).
+- 💻 Interested in Software Development and Web Development.
+- 🌱 Continuously improving my programming skills.
+- 🏠 Worked on a Voice Controlled Home Automation System.
+- 📚 Worked on an Online Library Management System.
+- 🤝 Interested in Team Leadership and Collaboration.
+- 🎯 Always ready to learn new technologies.
 
 ---
 
@@ -39,22 +46,22 @@ I'm continuously learning new technologies, improving my coding skills, and work
 
 ## 🚀 Featured Projects
 
-### 🏠 Voice Controlled Home Automation System
+### 🏠 1. Voice Controlled Home Automation System
 
 - Academic project focused on controlling home appliances through voice commands.
-- Designed an interactive dashboard for controlling lights, fans, TVs, and air conditioners.
-- Supports voice-based and manual control.
+- Designed an interactive dashboard for devices such as lights, fans, TVs, and air conditioners.
+- Supports both voice-based and manual control.
 - Worked with web technologies to support device control.
 
-**Technologies:** Web Technologies | Voice Control
+**Focus:** Home Automation | Web Technologies | User Interface
 
-### 📚 Online Library Management System
+### 📚 2. Online Library Management System
 
 - Academic project focused on digitally organizing library resources.
 - Explored a user-friendly interface for accessing library information.
 - Worked on application structure and project coordination.
 
-**Focus:** Web Development | Application Structure
+**Focus:** Web Development | Application Structure | Library Management
 
 ---
 
@@ -62,12 +69,23 @@ I'm continuously learning new technologies, improving my coding skills, and work
 
 **B.Tech – Computer Science and Engineering**
 
-DRK Institute of Science and Technology
+🏫 DRK Institute of Science and Technology
 
-Expected Graduation: 2028
+📅 Expected Graduation: 2028
 
 ---
- 
+
+## 🌟 Soft Skills
+
+- Team Leadership
+- Teamwork & Collaboration
+- Communication
+- Problem Solving
+- Adaptability
+- Time Management
+- Continuous Learning
+
+---
 
 ## 📫 Connect With Me
 
@@ -77,10 +95,19 @@ Expected Graduation: 2028
   </a>
 </p>
 
-- 📍 Hyderabad, Telangana, India
+📍 Hyderabad, Telangana, India
 
 ---
 
 <p align="center">
-  <b>✨ Learning Every Day | Building Step by Step | Growing as a Developer ✨</b>
+  <b>✨ Thanks for visiting my GitHub profile! ✨</b>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Keep+Learning;Keep+Building;Keep+Growing+%F0%9F%9A%80" />
+</p>
+
+<!-- ANIMATED FOOTER -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:6A5ACD&height=120&section=footer" width="100%" />
 </p>
